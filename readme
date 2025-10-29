@@ -1,0 +1,17 @@
+# Simulación de Consulta a RENIEC
+
+Proyecto educativo que simula una consulta a la RENIEC usando:
+- **Node.js**: API REST que simula la lógica de RENIEC y se conecta a MySQL.
+- **PHP**: Interfaz web que consume la API de Node.js.
+- **MySQL (XAMPP)**: Almacena los datos consultados.
+
+> ⚠️ **Nota**: Esta es una simulación. No se conecta a la RENIEC real ni usa IA.
+
+## Cómo ejecutar
+
+1. Iniciar XAMPP (Apache + MySQL).
+2. Importar `bd/db_reniec.sql` en phpMyAdmin (o crear la BD manualmente).
+3. En la carpeta `api-node`, ejecutar:
+   ```bash
+   npm install
+   node server.js
